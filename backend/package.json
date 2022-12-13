@@ -4,7 +4,7 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "start": "nodemon index",
+    "start": "node init && nodemon index",
     "test": "mocha --timeout 10000"
   },
   "keywords": [],
